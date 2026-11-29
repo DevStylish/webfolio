@@ -23,6 +23,9 @@ const tagColor = (tag: string): string => {
 		case 'Opinion Personal': return 'personal';
 		case 'Kotlin': return 'kotlin';
 		case 'OpenCode': return 'opencode';
+		case 'Proyectos': return 'proyectos';
+		case 'TypeScript': return 'typescript';
+		case 'PostgreSQL': return 'postgresql';
 		default: return 'default-tag';
 	}
 };
@@ -138,7 +141,8 @@ const tagColor = (tag: string): string => {
 			.featured img {
 				width: 100%;
 				height: 320px;
-				object-fit: cover;
+				object-fit: contain;
+				background: rgba(var(--gray-light), 0.5);
 				display: block;
 			}
 			.featured-body {
@@ -197,7 +201,8 @@ const tagColor = (tag: string): string => {
 			.card img {
 				width: 100%;
 				height: 200px;
-				object-fit: cover;
+				object-fit: contain;
+				background: rgba(var(--gray-light), 0.5);
 				display: block;
 				transition: transform 0.3s ease;
 			}
@@ -314,6 +319,9 @@ const tagColor = (tag: string): string => {
 			.personal { background-color: grey; }
 			.kotlin { background-color: violet; }
 			.opencode { background-color: teal; }
+			.proyectos { background-color: seagreen; }
+			.typescript { background-color: #3178c6; }
+			.postgresql { background-color: #336791; }
 			.default-tag { background-color: rgb(var(--gray)); }
 
 			@media (max-width: 720px) {
