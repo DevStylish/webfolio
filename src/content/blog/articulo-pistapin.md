@@ -10,7 +10,7 @@ postTags: ["Proyectos", "JavaScript", "TypeScript", "PostgreSQL", "Opinion Perso
 
 ## Introducción
 
-En los últimos tiempos, mi amigo Juan Carlos (johnnyFinchDev) ha sido testigo de una situación que, por desgracia, se repite más de lo que nos gustaría: personas que pierden a sus mascotas, ya sea porque se escapan, se desorientan o por cualquier otro motivo.
+En los últimos tiempos, mi amigo Juan Carlos (JohnnyFinchDev) ha sido testigo de una situación que, por desgracia, se repite más de lo que nos gustaría: personas que pierden a sus mascotas, ya sea porque se escapan, se desorientan o por cualquier otro motivo.
 
 Cuando me contó la idea de crear una herramienta que ayudase a estas personas, me pareció una iniciativa fantástica. Ambos compartimos una especial afinidad por el software libre, las herramientas gratuitas y, sobre todo, por la idea de utilizar la tecnología para aportar algo positivo a la sociedad.
 
@@ -48,7 +48,7 @@ Aunque la tecnología es una parte fundamental de PistaPin, detrás de cualquier
 
 En este caso, quiero reconocer especialmente a quienes estamos haciendo posible esta iniciativa:
 
-- **Juan Carlos (johnnyFincDev)** — Autor y creador del proyecto. 🧑‍💻
+- **Juan Carlos (JohnnyFinchDev)** — Autor y creador del proyecto. 🧑‍💻
 - **Moisés (DevStylish)** — Co-desarrollador y colaborador técnico. 🛠️
 
 ## Retos y soluciones 🧩
